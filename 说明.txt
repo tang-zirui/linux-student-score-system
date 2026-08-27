@@ -1,0 +1,10 @@
+本目录已整理为可直接编译的 Linux 课设源码。
+
+程序名称：学生成绩管理系统
+编译方式：在 Linux 下执行 make，生成 score_system
+运行方式：./score_system
+
+核心能力：
+1. 成绩增查、平均分计算、按平均分排序、导出报表
+2. 用 open/read/write 把成绩保存到二进制文件 score.dat
+3. 用 fork 创建子进程，每 30 分钟自动备份数据

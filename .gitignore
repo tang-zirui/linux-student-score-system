@@ -1,0 +1,6 @@
+score_system
+*.o
+score.dat
+backup_*.dat
+score_report.txt
+代码.txt
